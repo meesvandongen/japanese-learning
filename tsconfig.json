@@ -13,6 +13,6 @@
     "skipLibCheck": true,
     "resolveJsonModule": true
   },
-  "include": ["src"],
+  "include": ["src", "cloudflare.config.ts", ".cloudflare/types"],
   "exclude": ["node_modules"]
 }
