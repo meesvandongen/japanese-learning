@@ -5,6 +5,7 @@ export default defineConfig({
     name: 'japanese-learning',
     compatibilityDate: '2025-09-27',
     compatibilityFlags: ['nodejs_compat'],
+    observability: { enabled: true },
     assets: {
       notFoundHandling: 'single-page-application',
     },
